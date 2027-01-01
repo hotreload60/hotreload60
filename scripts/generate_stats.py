@@ -8,7 +8,6 @@ import json
 import os
 import sys
 import urllib.request
-from datetime import datetime, timezone
 from html import escape
 
 USER = os.environ.get("STATS_USER", "hotreload60")
@@ -74,7 +73,7 @@ def stats_svg(user, repos):
     cc = user["contributionsCollection"]
     rows = [
         ("Total stars", sum(r["stargazerCount"] for r in repos)),
-        (f"Commits ({datetime.now(timezone.utc).year})", cc["totalCommitContributions"] + cc["restrictedContributionsCount"]),
+        ("Commits (last 12 months)", cc["totalCommitContributions"] + cc["restrictedContributionsCount"]),
         ("Pull requests", user["pullRequests"]["totalCount"]),
         ("Issues", user["issues"]["totalCount"]),
         ("Contributed to", user["repositoriesContributedTo"]["totalCount"]),
@@ -88,7 +87,7 @@ def stats_svg(user, repos):
             f'<text x="45" y="{y}" fill="{MUTED}" style="{FONT};font-size:14px">{escape(label)}:</text>'
             f'<text x="330" y="{y}" fill="{TEXT}" text-anchor="end" style="{FONT};font-size:14px;font-weight:700">{fmt(value)}</text>'
         )
-    name = user["name"] or user["login"]
+    name = os.environ.get("STATS_NAME") or user["name"] or user["login"]
     return card(360, 225, f"{name}'s GitHub Stats", body)
 
 

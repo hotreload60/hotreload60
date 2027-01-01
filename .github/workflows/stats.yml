@@ -25,6 +25,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           STATS_USER: hotreload60
+          STATS_NAME: Sujal Khedekar
           STATS_PINS: Sujay-Dynamisch/FireOTA,Sujay-Dynamisch/whatsapp-crm,Sujay-Dynamisch/omnichat_ui,Sujay-Dynamisch/Mobile-Fastlane-Framework
         run: python scripts/generate_stats.py
       - name: Commit changes
