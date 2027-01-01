@@ -63,10 +63,10 @@ I'm a **full-stack developer and Flutter engineer** based in Thane, India. I tak
 ### Open source
 
 <p align="center">
-  <a href="https://github.com/Sujay-Dynamisch/FireOTA"><img src="assets/stats/repo-FireOTA.svg" /></a>
-  <a href="https://github.com/Sujay-Dynamisch/whatsapp-crm"><img src="assets/stats/repo-whatsapp-crm.svg" /></a>
-  <a href="https://github.com/Sujay-Dynamisch/omnichat_ui"><img src="assets/stats/repo-omnichat_ui.svg" /></a>
-  <a href="https://github.com/Sujay-Dynamisch/Mobile-Fastlane-Framework"><img src="assets/stats/repo-Mobile-Fastlane-Framework.svg" /></a>
+  <a href="https://github.com/Sujay-Dynamisch/FireOTA"><img src="assets/stats/repo-FireOTA.svg?v=8615258e" /></a>
+  <a href="https://github.com/Sujay-Dynamisch/whatsapp-crm"><img src="assets/stats/repo-whatsapp-crm.svg?v=2a21d6b1" /></a>
+  <a href="https://github.com/Sujay-Dynamisch/omnichat_ui"><img src="assets/stats/repo-omnichat_ui.svg?v=a345fe1a" /></a>
+  <a href="https://github.com/Sujay-Dynamisch/Mobile-Fastlane-Framework"><img src="assets/stats/repo-Mobile-Fastlane-Framework.svg?v=44b9e12c" /></a>
 </p>
 
 <p align="center"><sub>My open source work is published under <a href="https://github.com/Sujay-Dynamisch">@Sujay-Dynamisch</a>.</sub></p>
@@ -98,8 +98,8 @@ I'm a **full-stack developer and Flutter engineer** based in Thane, India. I tak
 ### GitHub stats
 
 <p align="center">
-  <img height="160" src="assets/stats/stats.svg" />
-  <img height="160" src="assets/stats/top-langs.svg" />
+  <img height="160" src="assets/stats/stats.svg?v=94ae38e4" />
+  <img height="160" src="assets/stats/top-langs.svg?v=499e97d6" />
 </p>
 <p align="center">
   <img height="160" src="https://streak-stats.demolab.com/?user=hotreload60&theme=tokyonight&hide_border=true" />

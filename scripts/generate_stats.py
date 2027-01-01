@@ -4,8 +4,10 @@
 Runs in GitHub Actions with GITHUB_TOKEN and writes into assets/stats/.
 Only public data is read, so it needs no personal token.
 """
+import hashlib
 import json
 import os
+import re
 import sys
 import urllib.request
 from html import escape
@@ -14,6 +16,7 @@ USER = os.environ.get("STATS_USER", "hotreload60")
 PINS = [p for p in os.environ.get("STATS_PINS", "").split(",") if p]
 OUT = os.environ.get("STATS_OUT", "assets/stats")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
+README = os.environ.get("STATS_README", "README.md")
 
 BG, BORDER, TITLE, TEXT, ICON, MUTED = "#1a1b27", "#2a2e42", "#70a5fd", "#38bdae", "#bf91f3", "#a9b1d6"
 FONT = "font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif"
@@ -166,6 +169,25 @@ def main():
         with open(os.path.join(OUT, fname), "w", encoding="utf-8") as fh:
             fh.write(svg)
         print("wrote", fname)
+    bust_cache(files)
+
+
+def bust_cache(files):
+    """Give each card link in the README a version from its content.
+
+    Browsers and GitHub cache images by URL, so a new version makes the
+    profile show a changed card right away instead of a stale copy.
+    """
+    if not os.path.exists(README):
+        return
+    with open(README, encoding="utf-8") as fh:
+        text = fh.read()
+    for fname, svg in files.items():
+        version = hashlib.sha1(svg.encode()).hexdigest()[:8]
+        pattern = re.escape(f"{OUT}/{fname}") + r"(\?v=\w+)?"
+        text = re.sub(pattern, f"{OUT}/{fname}?v={version}", text)
+    with open(README, "w", encoding="utf-8") as fh:
+        fh.write(text)
 
 
 if __name__ == "__main__":
