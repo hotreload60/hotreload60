@@ -63,10 +63,10 @@ I'm a **full-stack developer and Flutter engineer** based in Thane, India. I tak
 ### Open source
 
 <p align="center">
-  <a href="https://github.com/Sujay-Dynamisch/FireOTA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sujay-Dynamisch&repo=FireOTA&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Sujay-Dynamisch/whatsapp-crm"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sujay-Dynamisch&repo=whatsapp-crm&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Sujay-Dynamisch/omnichat_ui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sujay-Dynamisch&repo=omnichat_ui&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Sujay-Dynamisch/Mobile-Fastlane-Framework"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sujay-Dynamisch&repo=Mobile-Fastlane-Framework&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/Sujay-Dynamisch/FireOTA"><img src="assets/stats/repo-FireOTA.svg" /></a>
+  <a href="https://github.com/Sujay-Dynamisch/whatsapp-crm"><img src="assets/stats/repo-whatsapp-crm.svg" /></a>
+  <a href="https://github.com/Sujay-Dynamisch/omnichat_ui"><img src="assets/stats/repo-omnichat_ui.svg" /></a>
+  <a href="https://github.com/Sujay-Dynamisch/Mobile-Fastlane-Framework"><img src="assets/stats/repo-Mobile-Fastlane-Framework.svg" /></a>
 </p>
 
 <p align="center"><sub>My open source work is published under <a href="https://github.com/Sujay-Dynamisch">@Sujay-Dynamisch</a>.</sub></p>
@@ -98,8 +98,11 @@ I'm a **full-stack developer and Flutter engineer** based in Thane, India. I tak
 ### GitHub stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=hotreload60&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hotreload60&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  <img height="160" src="assets/stats/stats.svg" />
+  <img height="160" src="assets/stats/top-langs.svg" />
+</p>
+<p align="center">
+  <img height="160" src="https://streak-stats.demolab.com/?user=hotreload60&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
