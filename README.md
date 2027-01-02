@@ -98,8 +98,8 @@ I'm a **full-stack developer and Flutter engineer** based in Thane, India. I tak
 ### GitHub stats
 
 <p align="center">
-  <img height="160" src="assets/stats/stats.svg?v=90b0efbc" />
-  <img height="160" src="assets/stats/top-langs.svg?v=499e97d6" />
+  <img height="160" src="assets/stats/stats.svg?v=51e1b2b9" />
+  <img height="160" src="assets/stats/top-langs.svg?v=84a1d926" />
 </p>
 <p align="center">
   <img height="160" src="https://streak-stats.demolab.com/?user=hotreload60&theme=tokyonight&hide_border=true" />
